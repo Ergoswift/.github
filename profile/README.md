@@ -19,3 +19,7 @@ SheetMD is an open protocol for moving between Excel workbooks and Markdown. Try
 [Ergoswift add-ins](https://ergoswift.tools/) help you search across columns, see which filters are hiding rows and keep slicers within reach as you scroll.
 
 [Free Excel guides](https://ergoswift.tools/guides/) · [Suggest a fix](https://ergoswift.tools/suggest/) · [Vote on ideas](https://ergoswift.tools/products/)
+
+## Support Daniel’s work
+
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/danielmoriarty)
